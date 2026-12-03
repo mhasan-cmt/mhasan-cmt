@@ -8,7 +8,7 @@
 *Building AI voice, automation, and cloud systems in production. Doing applied ML research on the side.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mhasancmt-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhasancmt)
-<!--[![Website](https://img.shields.io/badge/Portfolio-shafin.dev-111827?style=flat-square&logo=firefox&logoColor=white)](https://shafin.dev)-->
+[![Website](https://img.shields.io/badge/Portfolio-shafin.dev-111827?style=flat-square&logo=firefox&logoColor=white)](https://mhasan-cmt.github.io/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--5222--4899-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-5222-4899)
 [![Location](https://img.shields.io/badge/Dhaka%2C_Bangladesh-🇧🇩-E53E3E?style=flat-square)](https://github.com/mhasan-cmt)
 
